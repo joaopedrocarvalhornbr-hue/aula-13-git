@@ -1,0 +1,19 @@
+# Dependências
+node_modules/
+npm-debug.log*
+
+# Arquivos compilados / Build
+dist/
+build/
+*.min.js
+
+# Variáveis de ambiente
+.env
+.env.local
+.env.*.local
+
+# Arquivos do sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
