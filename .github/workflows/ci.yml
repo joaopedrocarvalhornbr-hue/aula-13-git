@@ -1,0 +1,20 @@
+name: CI - Pipeline de Verificação
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar código do repositório
+        uses: actions/checkout@v4
+
+      - name: Executar verificação inicial
+        run: echo "Pipeline de CI executado com sucesso no GitHub Actions!"
+
+      - name: Listar arquivos do projeto
+        run: ls -la
