@@ -1,0 +1,1 @@
+function validarLogin() { return true; }
